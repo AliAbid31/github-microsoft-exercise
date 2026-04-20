@@ -4,6 +4,8 @@
 
 Hey AliAbid31!
 
+This is the Github Exercise from Introduction to Github Module from Microsoft
+
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
 Remember, it's self-paced so feel free to take a break! ☕️
